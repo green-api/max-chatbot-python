@@ -6,11 +6,11 @@ bot = GreenAPIBot(
 
 @bot.router.message()
 def message_handler(notification: Notification) -> None:
-    if "@g.us" in notification.get_chat():
+    if "-" in notification.get_chat():
         print("Incoming message", notification.get_id_message(), "in group chat", notification.get_chat(), "from", notification.get_sender())
         notification.answer("Hello, group!")
         # Add your implementation
-    if "@c.us" in notification.get_chat():
+    else:
         print("Incoming message", notification.get_id_message(), "in contact chat", notification.get_chat())
         notification.answer("Hello, contact!")
          # Add your implementation
