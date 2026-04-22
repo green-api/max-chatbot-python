@@ -1,1 +1,1 @@
-max-api-client-python>=1.0.0
+max-api-client-python>=1.0.1
